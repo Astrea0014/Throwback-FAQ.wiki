@@ -26,7 +26,8 @@ In order to run the game, you will need to navigate to the folder where it is co
 (*if you cannot see file extensions, go to View -> Show File name extensions*)
 * RainbowSix.bat
 * RainbowSixGame.exe
-* RainbowSix.exe  
+* RainbowSix.exe
+
 If you have located multiple of the listed files, you shall run the one that is highest in the list. For example: If you find both RainbowSix.bat and RainbowSix.exe, you shall run RainbowSix.bat as it is listed higher.  
   
 And that should be it! If you encounter any errors starting the game, refer to the FAQ [here](). If the FAQ does not contain a solution for your issue, the solution listed does not work, or you have any other questions, make a post in the help forum in the Operation Throwback Discord server!
