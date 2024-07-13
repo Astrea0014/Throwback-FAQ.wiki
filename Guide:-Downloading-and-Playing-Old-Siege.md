@@ -21,6 +21,8 @@ Some browsers will flag the download as malicious (*see [Why is my antivirus fla
 
 8. Inside of your newly created folder where you have put the downloader, there will be a Downloads folder. Inside of it you will find a folder for every old siege version you have downloaded so far.
 
+9. Wait for the R6 Downloader to reach 100%!
+
 ## How do I run the game now that it is downloaded?
 In order to run the game, you will need to navigate to the folder where it is contained inside of the Downloads folder. Once there you look for either of these three files:
 (*if you cannot see file extensions, go to View -> Show File name extensions*)
