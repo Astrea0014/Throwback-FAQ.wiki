@@ -11,7 +11,7 @@ If you are more of a fan of textual guides however, you can find one below the v
 This is important as some files that are required to make the game work properly are flagged as viruses. See [Why is my antivirus flagging files as malicious?](Why-is-my-antivirus-flagging-files-as-malicious%3F)
 
 4. Go to [this]() message in the Operation Throwback discord server. Inside of the #r6-downloader channel you can find a post labled with SlejmUr. Go ahead and download it to the folder you just created. // ADD LINK  
-Some browsers will flag the download as malicious (*see [Why is my antivirus flagging files as malicious?](Why-is-my-antivirus-flagging-files-as-malicious%3F) for more context*), and if it happens to you go ahead and follow the [Guide: Disabling Browser Security](Guide:-Disabling-Browser-Security).
+Some browsers will flag the download as malicious (*see [Why is my antivirus flagging files as malicious?](Why-is-my-antivirus-flagging-files-as-malicious%3F) for more context*), and if it happens to you go ahead and follow the [Guide: Disabling Browser Security](Guide%3A-Disabling-Browser-Security).
 
 5. Run the downloader and follow the instructions on the screen.
 
