@@ -11,7 +11,7 @@ Go to *System → Firewall exceptions* in the Radmin VPN window and press *Allow
 
 Now Radmin VPN is configured and ready for use.
 
-# Hosting and joining custom games
+# Creating or joining a Radmin VPN network
 In order to play with other people you first need to be in the same Radmin VPN network as them. You can either create your very own network that people can join, or you can join an already existing network. Creating or joining a network has no effect on who has the ability to host. For example, person 1 can be the owner of the Radmin VPN network while person 2 hosts the custom game without any issues. The important part is that person 1 and person 2 are in the same Radmin VPN network.
 
 ## Creating your own private Radmin VPN network
