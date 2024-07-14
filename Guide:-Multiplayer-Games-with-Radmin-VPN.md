@@ -36,6 +36,7 @@ In order to play, there needs to be one person that hosts the game, and all othe
 
 ### Does it matter *who* hosts the game?
 Yes, it can matter in the circumstance that the individuals participating are located far apart from each other geographically. The individual hosting the game will act as the *server*. This means that based on how far away the other players are from the host, they might have high and sometimes uncomfortable game latencies and experience network lag.  
+  
 As an example, suppose three people play together. One is in the United States, one is in the United Kingdom and one is in Russia, the person located in the United Kingdom shall preferrably act as the host, because that individual is geographically right between the other two individuals. This makes sure that the game network latency, or '*ping*', is as low as possible for everyone participating.
 
 ## How do I host a custom game?
