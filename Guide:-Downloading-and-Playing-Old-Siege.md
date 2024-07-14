@@ -25,7 +25,7 @@ Some browsers will flag the download as malicious (*see [Why is my antivirus fla
 
 ## How do I run the game now that it is downloaded?
 In order to run the game, you will need to navigate to the folder where it is contained inside of the Downloads folder. Once there you look for either of these three files:
-(*if you cannot see file extensions, go to View -> Show File name extensions*)
+(*if you cannot see file extensions, go to View → Show File name extensions*)
 * RainbowSix.bat
 * RainbowSixGame.exe
 * RainbowSix.exe
