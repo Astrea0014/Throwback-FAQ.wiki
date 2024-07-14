@@ -1,6 +1,29 @@
 Welcome to the frequently asked questions page!  
 Here you can find answers to many questions we on the staff get asked frequently.  
 
+# General
+## I do not own Rainbow Six: Siege on Steam, can I download using my Ubisoft/Epic Games account instead?
+The simple answer is that you **cannot**.  
+The technical answer is that our downloaders use Steam's depot service in order to download old versions of the game from their servers.  
+In order to get access to the Steam servers, you need a valid Steam account that has a valid license for Rainbow Six: Siege registered to it.  
+You cannot authorize a connection to the **Steam** depot servers using a **Ubisoft** or **Epic Games** account, just like you cannot log into Steam using your Ubisoft or Epic Games account.
+
+## How do I play with other people?
+For this question there is a written guide on how to do just that. See [Guide: Multiplayer Games with Radmin VPN](Guide%3A-Multiplayer-Games-with-Radmin-VPN)!
+
+# Security
+## Why does the downloader ask for my Steam account details? Is this safe?
+The downloader needs your account details in order to authorize its connection to the Steam servers, where the game is downloaded from.  
+If you are interested in a broader technical breakdown of why it needs your account details, you can find that [here](Why-does-the-downloader-ask-for-my-account-details%3F)!
+
+## Why does my antivirus flag many of these files as malicious? Is this safe?
+Many of our files are falsely flagged as malicious and they are safe to use.  
+If you are interested in a technical breakdown of why they are falsely flagged, you can find that [here](Why-is-my-antivirus-flagging-files-as-malicious%3F)!
+
+## Is it safe for Radmin VPN to show my IP address to other random people I do not know?
+The IP address listed inside of a Radmin VPN network is not your *real* IP address.  
+If you are interested in a techincal breakdown of why it is not your *real* IP address, you can find that [here](Is-it-safe-for-Radmin-VPN-to-show-my-IP-address%3F)!
+
 # Game Errors
 ### Note: Make sure you have a properly configured antivirus exclusion before trying any of the solutions below.
 See [Guide: Antivirus Exclusion](Guide%3A-Antivirus-Exclusion).
@@ -21,4 +44,3 @@ If you get this error while trying to start your game, you will need to replace 
 
 # Downloader
 # Liberator
-# Security
