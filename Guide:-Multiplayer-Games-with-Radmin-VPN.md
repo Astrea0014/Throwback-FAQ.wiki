@@ -29,3 +29,32 @@ To join an already existing Radmin VPN network you do the following:
 2. Input the network name and password for the network you wish to join.
 
 Now you will be able to see the network you just joined in the network list below.
+
+# Hosting or joining an old siege custom game
+Now that you have Radmin VPN set up and you and all of the other players are in the same network, it is time to play. But how does one do that?  
+In order to play, there needs to be one person that hosts the game, and all others join it.
+
+### Does it matter *who* hosts the game?
+Yes, it can matter in the circumstance that the individuals participating are located far apart from each other geographically. The individual hosting the game will act as the *server*. This means that based on how far away the other players are from the host, they might have high and sometimes uncomfortable game latencies and experience network lag.  
+As an example, suppose three people play together. One is in the United States, one is in the United Kingdom and one is in Russia, the person located in the United Kingdom shall preferrably act as the host, because that individual is geographically right between the other two individuals. This makes sure that the game network latency, or '*ping*', is as low as possible for everyone participating.
+
+## How do I host a custom game?
+In order to host a custom game, you can follow these steps:
+1. In the *Rainbow Six: Siege* client, navigate to *Play → Custom Game → Create Local*. Note that this may differ slightly depending on which version is played.
+
+2. Configure a new playlist or select an already created playlist. This is where you choose which map, gamemode and other game rules the custom game shall have.
+
+3. Press *Create Custom Game*.
+
+4. You should now see a lobby with only you in it!  
+Now other people that are in a Radmin VPN network with you and are running the same version of the game as you can join your custom game as specified below.
+
+## How do I join a custom game?
+In order to join an already hosted custom game, you can follow these steps:
+1. In the *Rainbow Six: Siege* client, navigate to *Play → Custom Game → Join Local*. Note that this may differ slightly depending on which version is played.
+
+2. Look for the game host's username in the list. If you cannot find it, refer to the *Why can I not find the game host's username in the join list?* on the [frequently asked questions](Frequently-Asked-Questions] page. // EDIT LINK
+
+3. Press the game host's username in the list and press *Join as Player*.
+
+4. You should now see a lobby with the other players in!
