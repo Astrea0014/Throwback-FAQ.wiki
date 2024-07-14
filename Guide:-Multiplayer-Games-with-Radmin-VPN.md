@@ -5,7 +5,7 @@ Note that there is no official matchmaking in old versions of siege, since there
 1. Download the Radmin VPN installer from their website [here](https://www.radmin-vpn.com/) and run the installer.
 
 2. Once the installer is complete, and the Radmin VPN window is open, you will need to configure a setting.
-Go to 'System' -> Firewall exceptions' in the Radmin VPN window and press 'Allow all apps'.
+Go to *System -> Firewall exceptions* in the Radmin VPN window and press *Allow all apps*.
 
 3. If the big power button in the Radmin VPN window is red, indicating that Radmin VPN is disabled, go ahead and press it to enable Radmin VPN.
 
