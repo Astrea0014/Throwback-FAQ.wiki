@@ -20,7 +20,7 @@ If you are interested in a broader technical breakdown of why it needs your acco
 Many of our files are falsely flagged as malicious and they are safe to use.  
 If you are interested in a technical breakdown of why they are falsely flagged, you can find that [here](Why-is-my-antivirus-flagging-files-as-malicious%3F)!
 
-## Is it safe for Radmin VPN to show my IP address to other random people I do not know?
+## Is it safe for Radmin VPN to show my IP address to others?
 The IP address listed inside of a Radmin VPN network is not your *real* IP address.  
 If you are interested in a techincal breakdown of why it is not your *real* IP address, you can find that [here](Is-it-safe-for-Radmin-VPN-to-show-my-IP-address%3F)!
 
